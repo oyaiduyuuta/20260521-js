@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AI FASHION ARCHIVE</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header id="header">
+
+  <div class="logo">AI ARCHIVE</div>
+
+  <nav>
+    <ul>
+      <li><a href="#">HOME</a></li>
+      <li><a href="#ai-stylist">AI STYLIST</a></li>
+      <li><a href="#directory">DIRECTORY</a></li>
+    </ul>
+  </nav>
+
+</header>
+
+<section class="hero">
+
+  <div class="hero-content">
+    <h1 class="hero-title">THE ARCHIVE</h1>
+    <p class="hero-text">EXPLORE EVERY FASHION BRAND IN THE WORLD</p>
+    
+    <div class="search-container">
+      <input type="text" id="brandSearch" placeholder="Search brands (e.g., Prada, Nike, Supreme)...">
+    </div>
+  </div>
+
+</section>
+
+<section class="ai-section" id="ai-stylist">
+  <h2 class="section-title fade">AI PERSONAL STYLIST</h2>
+  <p class="section-subtitle fade">特徴を選択すると、AIがあなたに似合うスタイルを提案します。</p>
+
+  <div class="ai-advisor-box fade">
+    <div class="survey-group">
+      <label>1. あなたの骨格タイプは？</label>
+      <select id="bodyType">
+        <option value="straight">ストレート（立体的な上重心体型）</option>
+        <option value="wave">ウェーブ（華奢で柔らかな下重心体型）</option>
+        <option value="natural">ナチュラル（骨組みがしっかりしたスタイリッシュ体型）</option>
+      </select>
+    </div>
+
+    <div class="survey-group">
+      <label>2. 目指したい雰囲気・スタイルは？</label>
+      <select id="styleVibe">
+        <option value="mode">モード・ハイエンド（洗練された黒ベース）</option>
+        <option value="street">ストリート・カジュアル（ラフでトレンド感重視）</option>
+        <option value="minimal">ミニマル・クリーン（上品でシンプルな大人っぽさ）</option>
+      </select>
+    </div>
+
+    <button id="aiSuggestBtn" class="ai-btn">AIにコーデを提案してもらう</button>
+  </div>
+
+  <div class="ai-result-container" id="aiResultArea"></div>
+</section>
+
+<section class="directory-section" id="directory">
+  <h2 class="section-title fade">BRAND DIRECTORY</h2>
+  
+  <div class="alphabet-nav fade">
+    <button class="index-btn" data-letter="A">A</button>
+    <button class="index-btn" data-letter="B">B</button>
+    <button class="index-btn" data-letter="C">C</button>
+    <button class="index-btn" data-letter="D">D</button>
+    <button class="index-btn" data-letter="H">H</button>
+    <button class="index-btn" data-letter="M">M</button>
+    <button class="index-btn" data-letter="N">N</button>
+    <button class="index-btn" data-letter="P">P</button>
+    <button class="index-btn" data-letter="S">S</button>
+    <button class="index-btn" data-letter="V">V</button>
+  </div>
+
+  <div class="brands-grid" id="brandsContainer">
+    </div>
+</section>
+
+<footer>
+
+  <h3>WORLD FASHION ARCHIVE × AI</h3>
+
+  <div class="sns">
+    <a href="#">Instagram</a>
+    <a href="#">TikTok</a>
+    <a href="#">X</a>
+  </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
